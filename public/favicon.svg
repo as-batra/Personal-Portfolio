@@ -10,7 +10,6 @@
   </defs>
   <rect width="100" height="100" rx="24" fill="#000000" />
   <rect width="96" height="96" x="2" y="2" rx="22" fill="none" stroke="rgba(255, 255, 255, 0.1)" stroke-width="1.5" />
-  <!-- Elegant Letter A -->
-  <path d="M 28 72 L 47 24 C 48 21.5, 52 21.5, 53 24 L 72 72" fill="none" stroke="url(#glow)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" filter="url(#shadow)" />
-  <path d="M 38 52 L 62 52" fill="none" stroke="url(#glow)" stroke-width="7" stroke-linecap="round" />
+  <!-- Stylized caret-like Letter A matching uploaded design -->
+  <path d="M25 75 L50 25 L75 75" fill="none" stroke="url(#glow)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" filter="url(#shadow)" />
 </svg>

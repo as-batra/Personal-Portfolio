@@ -39,7 +39,7 @@ function Counter({ value, duration = 1.5, suffix = "" }) {
 
 export default function Statistics() {
   const stats = [
-    { value: "250", suffix: "+", label: "DSA Problems Solved" },
+    { value: "300", suffix: "+", label: "DSA Problems Solved" },
     { value: "1", suffix: "", isText: true, textVal: "IEEE", label: "Published Researcher" },
     { value: "2026", suffix: "", isText: true, textVal: "Amazon ML", label: "Summer School" },
     { value: "8.0", suffix: "", isText: true, textVal: "Flipkart GRiD", label: "Semifinalist" },

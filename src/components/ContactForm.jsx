@@ -50,8 +50,8 @@ export default function ContactForm() {
   const socials = [
     {
       name: "LinkedIn",
-      handle: "arshjot-singh-a4951a24b",
-      url: "https://www.linkedin.com/in/arshjot-singh-a4951a24b/",
+      handle: "arshjotsingh05",
+      url: "https://www.linkedin.com/in/arshjotsingh05/",
       icon: <Linkedin size={20} />
     },
     {
@@ -68,120 +68,30 @@ export default function ContactForm() {
     },
     {
       name: "Email Directly",
-      handle: "arshjotsingh05@gmail.com",
-      url: "mailto:arshjotsingh05@gmail.com",
+      handle: "singharshjot78@gmail.com",
+      url: "mailto:singharshjot78@gmail.com",
       icon: <Mail size={20} />
     }
   ];
 
   return (
-    <div className="contact-container">
-      {/* Contact Form */}
-      <motion.form
-        className="contact-form glass-card"
-        onSubmit={handleSubmit}
+    <div className="contact-centered-container">
+      {/* Info & Social Cards */}
+      <motion.div 
+        className="contact-info-centered"
         initial={{ opacity: 0, y: 20 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true }}
         transition={{ duration: 0.6 }}
       >
-        <div className="form-group">
-          <label className="form-label" htmlFor="name">Your Name</label>
-          <input
-            type="text"
-            id="name"
-            name="name"
-            className="form-input"
-            placeholder="e.g. John Doe"
-            value={formState.name}
-            onChange={handleChange}
-            required
-          />
-        </div>
-
-        <div className="form-group">
-          <label className="form-label" htmlFor="email">Work Email</label>
-          <input
-            type="email"
-            id="email"
-            name="email"
-            className="form-input"
-            placeholder="e.g. john@company.com"
-            value={formState.email}
-            onChange={handleChange}
-            required
-          />
-        </div>
-
-        <div className="form-group">
-          <label className="form-label" htmlFor="subject">Subject</label>
-          <input
-            type="text"
-            id="subject"
-            name="subject"
-            className="form-input"
-            placeholder="e.g. Collaboration on AI Inference project"
-            value={formState.subject}
-            onChange={handleChange}
-          />
-        </div>
-
-        <div className="form-group">
-          <label className="form-label" htmlFor="message">Message</label>
-          <textarea
-            id="message"
-            name="message"
-            rows="5"
-            className="form-input"
-            placeholder="Type your proposal here..."
-            value={formState.message}
-            onChange={handleChange}
-            required
-            style={{ resize: 'vertical' }}
-          />
-        </div>
-
-        {status === 'success' && (
-          <div className="submit-success-msg">
-            <Check size={16} style={{ marginRight: '0.5rem', display: 'inline' }} />
-            Message sent successfully! Arshjot will get back to you shortly.
-          </div>
-        )}
-
-        {status === 'error' && (
-          <div style={{ padding: '1rem', borderRadius: '8px', background: 'rgba(239, 68, 68, 0.08)', border: '1px solid rgba(239, 68, 68, 0.2)', color: '#ef4444', textAlign: 'center', fontWeight: 500 }}>
-            <AlertCircle size={16} style={{ marginRight: '0.5rem', display: 'inline' }} />
-            Please fill in all required fields.
-          </div>
-        )}
-
-        <button
-          type="submit"
-          className="btn-primary"
-          disabled={status === 'sending'}
-          style={{ width: '100%', justifyContent: 'center' }}
-        >
-          {status === 'sending' ? (
-            <span>Sending...</span>
-          ) : (
-            <>
-              <Send size={16} />
-              Send Secure Proposal
-            </>
-          )}
-        </button>
-      </motion.form>
-
-      {/* Info & Social Cards */}
-      <div className="contact-info">
-        <div style={{ textAlign: 'left' }}>
-          <h3 className="contact-info-title">Let's Discuss Internships, Publications, or Projects</h3>
-          <p className="contact-info-desc" style={{ color: 'var(--text-secondary)', lineHeight: '1.6' }}>
-            I am currently searching for opportunities where I can apply my expertise in Machine Learning, Edge Devices, and High-Performance Web Infrastructures. Whether you are at a top tech company, a research lab, or an early-stage startup, I'd love to connect.
+        <div style={{ textAlign: 'center', maxWidth: '700px', margin: '0 auto 3rem auto' }}>
+          <h3 className="contact-info-title" style={{ textAlign: 'center' }}>Let's Connect for SDE Openings</h3>
+          <p className="contact-info-desc" style={{ color: 'var(--text-secondary)', lineHeight: '1.6', fontSize: '1rem' }}>
+            I am actively searching for 2026-27 Software Engineering internship and full-time opportunities. Reach out via email directly or connect on LinkedIn/GitHub!
           </p>
         </div>
 
-        <div className="contact-social-grid">
+        <div className="contact-social-grid-wide">
           {socials.map((soc, idx) => (
             <a
               key={idx}
@@ -189,16 +99,17 @@ export default function ContactForm() {
               target="_blank"
               rel="noopener noreferrer"
               className="contact-social-card glass-card"
+              style={{ padding: '1.5rem 2rem' }}
             >
-              <div>{soc.icon}</div>
+              <div style={{ color: 'var(--accent-blue)' }}>{soc.icon}</div>
               <div style={{ textAlign: 'left' }}>
-                <div className="contact-social-name">{soc.name}</div>
-                <div className="contact-social-handle">{soc.handle}</div>
+                <div className="contact-social-name" style={{ fontSize: '1.1rem' }}>{soc.name}</div>
+                <div className="contact-social-handle" style={{ fontSize: '0.85rem' }}>{soc.handle}</div>
               </div>
             </a>
           ))}
         </div>
-      </div>
+      </motion.div>
     </div>
   );
 }

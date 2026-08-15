@@ -4,39 +4,39 @@ import { Terminal, Code, Cpu, Database, Cpu as CoreIcon, Settings, Compass } fro
 export default function TechStack() {
   const categories = [
     {
-      title: "AI / ML",
+      title: "AI / ML & Edge",
       icon: <Cpu size={18} />,
-      items: ["YOLO", "ONNX", "TensorFlow", "Computer Vision"]
+      items: ["YOLOv8n", "ONNX Runtime", "Edge AI", "Computer Vision", "Model Quantization"]
     },
     {
       title: "Languages",
       icon: <Terminal size={18} />,
-      items: ["C++", "Python", "JavaScript"]
+      items: ["C (Systems)", "C++", "Python", "JavaScript", "HTML5 & CSS3"]
     },
     {
-      title: "Backend",
+      title: "Backend & Systems",
       icon: <Compass size={18} />,
-      items: ["Node.js", "Express.js"]
+      items: ["Node.js", "Express.js", "REST APIs", "JWT Auth", "POSIX Syscalls"]
     },
     {
-      title: "Frontend",
+      title: "Frontend & Mobile",
       icon: <Code size={18} />,
-      items: ["React", "HTML & CSS", "Tailwind CSS"]
+      items: ["React.js", "React Native", "Expo Go", "Redux Toolkit", "Tailwind CSS"]
     },
     {
-      title: "Databases",
+      title: "Databases & CDNs",
       icon: <Database size={18} />,
-      items: ["MongoDB", "PostgreSQL"]
+      items: ["MongoDB", "Database Indexing", "Cloudinary CDN", "LocalStorage"]
     },
     {
-      title: "Core CS",
+      title: "Core CS Fundamentals",
       icon: <CoreIcon size={18} />,
-      items: ["DSA", "DBMS", "Operating Systems", "OOP"]
+      items: ["Data Structures & Algorithms (300+ solved)", "Operating Systems", "Computer Architecture", "Object-Oriented Programming (OOP)"]
     },
     {
-      title: "Tools & Deployments",
+      title: "Hardware & Cloud Deployments",
       icon: <Settings size={18} />,
-      items: ["GitHub", "Postman", "Vercel", "Render"]
+      items: ["PYNQ-Z2 FPGA", "GitHub / Git", "Vercel", "Render CDN", "Lighthouse Performance"]
     }
   ];
 
@@ -72,7 +72,7 @@ export default function TechStack() {
           className="tech-group-card glass-card"
           variants={cardVariants}
           style={{
-            gridColumn: i === 6 ? 'span 3 / span 3' : 'auto' // tools card spans across 3 columns at full screen
+            gridColumn: i === 6 ? 'span 3 / span 3' : 'auto'
           }}
         >
           <h3 className="tech-group-title">
@@ -81,12 +81,11 @@ export default function TechStack() {
             </span>
             {cat.title}
           </h3>
-          <div className="tech-items-list">
+          <div className="tech-tags-flex" style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem', marginTop: '1rem' }}>
             {cat.items.map((item, idx) => (
-              <div key={idx} className="tech-item">
-                <span className="tech-item-name">{item}</span>
-                <span className="tech-item-dot" />
-              </div>
+              <span key={idx} className="tech-tag-badge">
+                {item}
+              </span>
             ))}
           </div>
         </motion.div>
