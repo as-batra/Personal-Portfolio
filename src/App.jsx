@@ -947,7 +947,7 @@ export default function App() {
           <footer className="footer">
             <div className="container">
               <p className="footer-text" style={{ marginBottom: '0.25rem' }}>
-                © {new Date().getFullYear()} Arshjot Singh. Built with Vite, React & Framer Motion. Dark luxury theme.
+                © {new Date().getFullYear()} Arshjot Singh
               </p>
               <p className="footer-text" style={{ fontSize: '0.75rem', color: 'var(--text-muted)' }}>
                 Last shipped: August 15, 2026 • This site is a living project
